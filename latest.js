@@ -3,6 +3,30 @@
   var ROOT = "https://blog.peekhole.com";
   var FALLBACK_POSTS = [
   {
+    "title": "Where Is the Scarface Easter Egg in GTA 6? | Peekhole",
+    "slug": "where-is-the-scarface-easter-egg-in-gta-6-peekhole",
+    "url": "https://blog.peekhole.com/posts/where-is-the-scarface-easter-egg-in-gta-6-peekhole.html",
+    "date": "2026-11-29",
+    "date_display": "November 29, 2026",
+    "description": "Where is the Scarface Easter egg in GTA 6? Next to the Cortez Hotel in Ocean Beach, between 12 and 2 PM in-game. The prize: the Little Friend W-10 SMG."
+  },
+  {
+    "title": "Where Is the Rooftop Pool Party in GTA 6? | Peekhole",
+    "slug": "where-is-the-rooftop-pool-party-in-gta-6-peekhole",
+    "url": "https://blog.peekhole.com/posts/where-is-the-rooftop-pool-party-in-gta-6-peekhole.html",
+    "date": "2026-11-29",
+    "date_display": "November 29, 2026",
+    "description": "Where is the rooftop pool party in GTA 6? On top of the Calique hotel in Ocean Beach, Vice City. Take the elevator to the pool level and turn left."
+  },
+  {
+    "title": "Can You Buy Businesses in GTA 6? | Peekhole",
+    "slug": "can-you-buy-businesses-in-gta-6-peekhole",
+    "url": "https://blog.peekhole.com/posts/can-you-buy-businesses-in-gta-6-peekhole.html",
+    "date": "2026-11-29",
+    "date_display": "November 29, 2026",
+    "description": "Can you buy businesses in GTA 6? No. Story mode has no businesses or income properties. You can only buy garages, through the Vice City Real Estate app."
+  },
+  {
     "title": "Is There a GTA 6 Crossover in NBA 2K27? | Peekhole",
     "slug": "is-there-a-gta-6-crossover-in-nba-2k27-peekhole",
     "url": "https://blog.peekhole.com/posts/is-there-a-gta-6-crossover-in-nba-2k27-peekhole.html",
@@ -17,30 +41,6 @@
     "date": "2026-11-28",
     "date_display": "November 28, 2026",
     "description": "How do you use RydeMe in GTA 6? Set a map marker, open RydeMe on the phone, pick Book Ryde, then hold L2 to skip the trip for $100."
-  },
-  {
-    "title": "What Is the Victoria Lee Jeweler Safe Code? | Peekhole",
-    "slug": "victoria-lee-jeweler-safe-code-gta-6-peekhole",
-    "url": "https://blog.peekhole.com/posts/victoria-lee-jeweler-safe-code-gta-6-peekhole.html",
-    "date": "2026-11-28",
-    "date_display": "November 28, 2026",
-    "description": "What is the Victoria Lee Jeweler safe code in GTA 6? It's 0347. Here's how to rob the Capri jewelry store quietly for up to $20,000."
-  },
-  {
-    "title": "Is GTA 6 on Sale for Black Friday? | Peekhole",
-    "slug": "is-gta-6-on-sale-for-black-friday-peekhole",
-    "url": "https://blog.peekhole.com/posts/is-gta-6-on-sale-for-black-friday-peekhole.html",
-    "date": "2026-11-27",
-    "date_display": "November 27, 2026",
-    "description": "Is GTA 6 on sale for Black Friday? Not officially. Rockstar, PlayStation and Xbox still list $79.99, but some key sellers knock off about $10."
-  },
-  {
-    "title": "Can You Post on Snapmatic in GTA 6? | Peekhole",
-    "slug": "can-you-post-on-snapmatic-in-gta-6-peekhole",
-    "url": "https://blog.peekhole.com/posts/can-you-post-on-snapmatic-in-gta-6-peekhole.html",
-    "date": "2026-11-27",
-    "date_display": "November 27, 2026",
-    "description": "Can you post on Snapmatic in GTA 6? No. Jason and Lucia can scroll, follow, like and read comments, but can't upload. Here's what the app does."
   }
 ];
   var STYLE_ID = "peekhole-latest-css";

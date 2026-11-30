@@ -3,6 +3,30 @@
   var ROOT = "https://blog.peekhole.com";
   var FALLBACK_POSTS = [
   {
+    "title": "What's in GTA 6 Update 1.003.000? | Peekhole",
+    "slug": "what-is-in-gta-6-update-1-003-000-peekhole",
+    "url": "https://blog.peekhole.com/posts/what-is-in-gta-6-update-1-003-000-peekhole.html",
+    "date": "2026-11-30",
+    "date_display": "November 30, 2026",
+    "description": "What's in GTA 6 update 1.003.000? The Nov 30 patch lists 117 fixes: story blockers, crashes, stuck weather, Xbox frame rate and a BuckMe interest bug."
+  },
+  {
+    "title": "Where Is the TMNT Easter Egg in GTA 6? | Peekhole",
+    "slug": "where-is-the-tmnt-easter-egg-in-gta-6-peekhole",
+    "url": "https://blog.peekhole.com/posts/where-is-the-tmnt-easter-egg-in-gta-6-peekhole.html",
+    "date": "2026-11-30",
+    "date_display": "November 30, 2026",
+    "description": "Where is the TMNT Easter egg in GTA 6? At a storm drain near Lake Tallaloko, north of Millport. Go after 10 PM to see four turtles, a rat and pizza boxes."
+  },
+  {
+    "title": "Can You Steal a Plane in GTA 6? | Peekhole",
+    "slug": "can-you-steal-a-plane-in-gta-6-peekhole",
+    "url": "https://blog.peekhole.com/posts/can-you-steal-a-plane-in-gta-6-peekhole.html",
+    "date": "2026-11-30",
+    "date_display": "November 30, 2026",
+    "description": "Can you steal a plane in GTA 6? Yes. Take a jet at a VCIA boarding bridge and fly away for a trophy, but trackers send fighter jets after you fast."
+  },
+  {
     "title": "Where Is the Scarface Easter Egg in GTA 6? | Peekhole",
     "slug": "where-is-the-scarface-easter-egg-in-gta-6-peekhole",
     "url": "https://blog.peekhole.com/posts/where-is-the-scarface-easter-egg-in-gta-6-peekhole.html",
@@ -17,30 +41,6 @@
     "date": "2026-11-29",
     "date_display": "November 29, 2026",
     "description": "Where is the rooftop pool party in GTA 6? On top of the Calique hotel in Ocean Beach, Vice City. Take the elevator to the pool level and turn left."
-  },
-  {
-    "title": "Can You Buy Businesses in GTA 6? | Peekhole",
-    "slug": "can-you-buy-businesses-in-gta-6-peekhole",
-    "url": "https://blog.peekhole.com/posts/can-you-buy-businesses-in-gta-6-peekhole.html",
-    "date": "2026-11-29",
-    "date_display": "November 29, 2026",
-    "description": "Can you buy businesses in GTA 6? No. Story mode has no businesses or income properties. You can only buy garages, through the Vice City Real Estate app."
-  },
-  {
-    "title": "Is There a GTA 6 Crossover in NBA 2K27? | Peekhole",
-    "slug": "is-there-a-gta-6-crossover-in-nba-2k27-peekhole",
-    "url": "https://blog.peekhole.com/posts/is-there-a-gta-6-crossover-in-nba-2k27-peekhole.html",
-    "date": "2026-11-28",
-    "date_display": "November 28, 2026",
-    "description": "Is there a GTA 6 crossover in NBA 2K27? Yes. Season 3 brings a Vice City park, Sahara Arena and themed events from Nov 27 to Jan 15."
-  },
-  {
-    "title": "How Do You Use RydeMe in GTA 6? | Peekhole",
-    "slug": "how-do-you-use-rydeme-in-gta-6-peekhole",
-    "url": "https://blog.peekhole.com/posts/how-do-you-use-rydeme-in-gta-6-peekhole.html",
-    "date": "2026-11-28",
-    "date_display": "November 28, 2026",
-    "description": "How do you use RydeMe in GTA 6? Set a map marker, open RydeMe on the phone, pick Book Ryde, then hold L2 to skip the trip for $100."
   }
 ];
   var STYLE_ID = "peekhole-latest-css";

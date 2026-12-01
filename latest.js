@@ -3,6 +3,22 @@
   var ROOT = "https://blog.peekhole.com";
   var FALLBACK_POSTS = [
   {
+    "title": "Can You Play GTA 6 in First Person? | Peekhole",
+    "slug": "can-you-play-gta-6-in-first-person-peekhole",
+    "url": "https://blog.peekhole.com/posts/can-you-play-gta-6-in-first-person-peekhole.html",
+    "date": "2026-12-01",
+    "date_display": "December 1, 2026",
+    "description": "Can you play GTA 6 in first person? Not officially. The Nov 30 patch killed the old phone glitch, but players already found a new garage trick."
+  },
+  {
+    "title": "Will GTA 6 Get DLC? | Peekhole",
+    "slug": "will-gta-6-get-dlc-peekhole",
+    "url": "https://blog.peekhole.com/posts/will-gta-6-get-dlc-peekhole.html",
+    "date": "2026-12-01",
+    "date_display": "December 1, 2026",
+    "description": "Will GTA 6 get DLC? Nothing is announced, but Bloomberg's Jason Schreier says Rockstar plans 'sideways expansion' plus an online mode."
+  },
+  {
     "title": "What's in GTA 6 Update 1.003.000? | Peekhole",
     "slug": "what-is-in-gta-6-update-1-003-000-peekhole",
     "url": "https://blog.peekhole.com/posts/what-is-in-gta-6-update-1-003-000-peekhole.html",
@@ -25,22 +41,6 @@
     "date": "2026-11-30",
     "date_display": "November 30, 2026",
     "description": "Can you steal a plane in GTA 6? Yes. Take a jet at a VCIA boarding bridge and fly away for a trophy, but trackers send fighter jets after you fast."
-  },
-  {
-    "title": "Where Is the Scarface Easter Egg in GTA 6? | Peekhole",
-    "slug": "where-is-the-scarface-easter-egg-in-gta-6-peekhole",
-    "url": "https://blog.peekhole.com/posts/where-is-the-scarface-easter-egg-in-gta-6-peekhole.html",
-    "date": "2026-11-29",
-    "date_display": "November 29, 2026",
-    "description": "Where is the Scarface Easter egg in GTA 6? Next to the Cortez Hotel in Ocean Beach, between 12 and 2 PM in-game. The prize: the Little Friend W-10 SMG."
-  },
-  {
-    "title": "Where Is the Rooftop Pool Party in GTA 6? | Peekhole",
-    "slug": "where-is-the-rooftop-pool-party-in-gta-6-peekhole",
-    "url": "https://blog.peekhole.com/posts/where-is-the-rooftop-pool-party-in-gta-6-peekhole.html",
-    "date": "2026-11-29",
-    "date_display": "November 29, 2026",
-    "description": "Where is the rooftop pool party in GTA 6? On top of the Calique hotel in Ocean Beach, Vice City. Take the elevator to the pool level and turn left."
   }
 ];
   var STYLE_ID = "peekhole-latest-css";

@@ -3,6 +3,30 @@
   var ROOT = "https://blog.peekhole.com";
   var FALLBACK_POSTS = [
   {
+    "title": "Is There a GTA 6 Christmas Update? | Peekhole",
+    "slug": "is-there-a-gta-6-christmas-update-peekhole",
+    "url": "https://blog.peekhole.com/posts/is-there-a-gta-6-christmas-update-peekhole.html",
+    "date": "2026-12-02",
+    "date_display": "December 2, 2026",
+    "description": "Is there a GTA 6 Christmas update? Rockstar hasn't announced one, but a Thanksgiving radio ad appeared after launch, so holiday surprises look possible."
+  },
+  {
+    "title": "Where Is the Mario Easter Egg in GTA 6? | Peekhole",
+    "slug": "where-is-the-mario-easter-egg-in-gta-6-peekhole",
+    "url": "https://blog.peekhole.com/posts/where-is-the-mario-easter-egg-in-gta-6-peekhole.html",
+    "date": "2026-12-02",
+    "date_display": "December 2, 2026",
+    "description": "Where is the Mario Easter egg in GTA 6? At the Lawton Co. Paper Mill ruins in Lummox County, where a floating block drops J and L caps."
+  },
+  {
+    "title": "Where Is the Furry Mission in GTA 6? | Peekhole",
+    "slug": "where-is-the-furry-mission-in-gta-6-peekhole",
+    "url": "https://blog.peekhole.com/posts/where-is-the-furry-mission-in-gta-6-peekhole.html",
+    "date": "2026-12-02",
+    "date_display": "December 2, 2026",
+    "description": "Where is the furry mission in GTA 6? From Chapter 3, find Chase, a man in a fox suit, cornered by police on Miramar Drive in Crosstown at night."
+  },
+  {
     "title": "Can You Play GTA 6 in First Person? | Peekhole",
     "slug": "can-you-play-gta-6-in-first-person-peekhole",
     "url": "https://blog.peekhole.com/posts/can-you-play-gta-6-in-first-person-peekhole.html",
@@ -17,30 +41,6 @@
     "date": "2026-12-01",
     "date_display": "December 1, 2026",
     "description": "Will GTA 6 get DLC? Nothing is announced, but Bloomberg's Jason Schreier says Rockstar plans 'sideways expansion' plus an online mode."
-  },
-  {
-    "title": "What's in GTA 6 Update 1.003.000? | Peekhole",
-    "slug": "what-is-in-gta-6-update-1-003-000-peekhole",
-    "url": "https://blog.peekhole.com/posts/what-is-in-gta-6-update-1-003-000-peekhole.html",
-    "date": "2026-11-30",
-    "date_display": "November 30, 2026",
-    "description": "What's in GTA 6 update 1.003.000? The Nov 30 patch lists 117 fixes: story blockers, crashes, stuck weather, Xbox frame rate and a BuckMe interest bug."
-  },
-  {
-    "title": "Where Is the TMNT Easter Egg in GTA 6? | Peekhole",
-    "slug": "where-is-the-tmnt-easter-egg-in-gta-6-peekhole",
-    "url": "https://blog.peekhole.com/posts/where-is-the-tmnt-easter-egg-in-gta-6-peekhole.html",
-    "date": "2026-11-30",
-    "date_display": "November 30, 2026",
-    "description": "Where is the TMNT Easter egg in GTA 6? At a storm drain near Lake Tallaloko, north of Millport. Go after 10 PM to see four turtles, a rat and pizza boxes."
-  },
-  {
-    "title": "Can You Steal a Plane in GTA 6? | Peekhole",
-    "slug": "can-you-steal-a-plane-in-gta-6-peekhole",
-    "url": "https://blog.peekhole.com/posts/can-you-steal-a-plane-in-gta-6-peekhole.html",
-    "date": "2026-11-30",
-    "date_display": "November 30, 2026",
-    "description": "Can you steal a plane in GTA 6? Yes. Take a jet at a VCIA boarding bridge and fly away for a trophy, but trackers send fighter jets after you fast."
   }
 ];
   var STYLE_ID = "peekhole-latest-css";

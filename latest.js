@@ -3,6 +3,30 @@
   var ROOT = "https://blog.peekhole.com";
   var FALLBACK_POSTS = [
   {
+    "title": "How Do You Rob a Store in GTA 6? | Peekhole",
+    "slug": "how-do-you-rob-a-store-in-gta-6-peekhole",
+    "url": "https://blog.peekhole.com/posts/how-do-you-rob-a-store-in-gta-6-peekhole.html",
+    "date": "2026-12-03",
+    "date_display": "December 3, 2026",
+    "description": "How do you rob a store in GTA 6? Mask up, aim at the cashier and pick Threaten. Patch 1.003 seems to have quietly cut the Threaten delay."
+  },
+  {
+    "title": "Who Is the Dumpster Lawyer in GTA 6? | Peekhole",
+    "slug": "who-is-the-dumpster-lawyer-in-gta-6-peekhole",
+    "url": "https://blog.peekhole.com/posts/who-is-the-dumpster-lawyer-in-gta-6-peekhole.html",
+    "date": "2026-12-03",
+    "date_display": "December 3, 2026",
+    "description": "Who is the Dumpster Lawyer in GTA 6? A random Vice City character in a suit and bow tie who trades legal advice for pills and can gift a unique pistol."
+  },
+  {
+    "title": "Can You Gamble in GTA 6? | Peekhole",
+    "slug": "can-you-gamble-in-gta-6-peekhole",
+    "url": "https://blog.peekhole.com/posts/can-you-gamble-in-gta-6-peekhole.html",
+    "date": "2026-12-03",
+    "date_display": "December 3, 2026",
+    "description": "Can you gamble in GTA 6? No. Leonida has at least two casinos, but you can't go inside, and Rockstar says gambling did not fit the story or the economy."
+  },
+  {
     "title": "Is There a GTA 6 Christmas Update? | Peekhole",
     "slug": "is-there-a-gta-6-christmas-update-peekhole",
     "url": "https://blog.peekhole.com/posts/is-there-a-gta-6-christmas-update-peekhole.html",
@@ -17,30 +41,6 @@
     "date": "2026-12-02",
     "date_display": "December 2, 2026",
     "description": "Where is the Mario Easter egg in GTA 6? At the Lawton Co. Paper Mill ruins in Lummox County, where a floating block drops J and L caps."
-  },
-  {
-    "title": "Where Is the Furry Mission in GTA 6? | Peekhole",
-    "slug": "where-is-the-furry-mission-in-gta-6-peekhole",
-    "url": "https://blog.peekhole.com/posts/where-is-the-furry-mission-in-gta-6-peekhole.html",
-    "date": "2026-12-02",
-    "date_display": "December 2, 2026",
-    "description": "Where is the furry mission in GTA 6? From Chapter 3, find Chase, a man in a fox suit, cornered by police on Miramar Drive in Crosstown at night."
-  },
-  {
-    "title": "Can You Play GTA 6 in First Person? | Peekhole",
-    "slug": "can-you-play-gta-6-in-first-person-peekhole",
-    "url": "https://blog.peekhole.com/posts/can-you-play-gta-6-in-first-person-peekhole.html",
-    "date": "2026-12-01",
-    "date_display": "December 1, 2026",
-    "description": "Can you play GTA 6 in first person? Not officially. The Nov 30 patch killed the old phone glitch, but players already found a new garage trick."
-  },
-  {
-    "title": "Will GTA 6 Get DLC? | Peekhole",
-    "slug": "will-gta-6-get-dlc-peekhole",
-    "url": "https://blog.peekhole.com/posts/will-gta-6-get-dlc-peekhole.html",
-    "date": "2026-12-01",
-    "date_display": "December 1, 2026",
-    "description": "Will GTA 6 get DLC? Nothing is announced, but Bloomberg's Jason Schreier says Rockstar plans 'sideways expansion' plus an online mode."
   }
 ];
   var STYLE_ID = "peekhole-latest-css";

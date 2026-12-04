@@ -3,6 +3,30 @@
   var ROOT = "https://blog.peekhole.com";
   var FALLBACK_POSTS = [
   {
+    "title": "How Do You Get the GTA 6 Relationship Boost? | Peekhole",
+    "slug": "how-do-you-boost-relationship-in-gta-6-peekhole",
+    "url": "https://blog.peekhole.com/posts/how-do-you-boost-relationship-in-gta-6-peekhole.html",
+    "date": "2026-12-04",
+    "date_display": "December 4, 2026",
+    "description": "How do you get the GTA 6 relationship boost? Take Jason and Lucia to the Old Goliath tree in Ambrosia with a knife and carve J+L into the trunk."
+  },
+  {
+    "title": "Did Take-Two Confirm GTA 6 on PC? | Peekhole",
+    "slug": "did-take-two-confirm-gta-6-on-pc-peekhole",
+    "url": "https://blog.peekhole.com/posts/did-take-two-confirm-gta-6-on-pc-peekhole.html",
+    "date": "2026-12-04",
+    "date_display": "December 4, 2026",
+    "description": "Did Take-Two confirm GTA 6 on PC? Yes, in DMCA notices it mentions a coming 'commercial release' on PC. No release date has been given yet."
+  },
+  {
+    "title": "Was There a Third Protagonist in GTA 6? | Peekhole",
+    "slug": "was-there-a-third-protagonist-in-gta-6-peekhole",
+    "url": "https://blog.peekhole.com/posts/was-there-a-third-protagonist-in-gta-6-peekhole.html",
+    "date": "2026-12-04",
+    "date_display": "December 4, 2026",
+    "description": "Was there a third protagonist in GTA 6? Rockstar says three leads were considered early on, then cut. A data miner claims to have found 'player_three.'"
+  },
+  {
     "title": "How Do You Rob a Store in GTA 6? | Peekhole",
     "slug": "how-do-you-rob-a-store-in-gta-6-peekhole",
     "url": "https://blog.peekhole.com/posts/how-do-you-rob-a-store-in-gta-6-peekhole.html",
@@ -17,30 +41,6 @@
     "date": "2026-12-03",
     "date_display": "December 3, 2026",
     "description": "Who is the Dumpster Lawyer in GTA 6? A random Vice City character in a suit and bow tie who trades legal advice for pills and can gift a unique pistol."
-  },
-  {
-    "title": "Can You Gamble in GTA 6? | Peekhole",
-    "slug": "can-you-gamble-in-gta-6-peekhole",
-    "url": "https://blog.peekhole.com/posts/can-you-gamble-in-gta-6-peekhole.html",
-    "date": "2026-12-03",
-    "date_display": "December 3, 2026",
-    "description": "Can you gamble in GTA 6? No. Leonida has at least two casinos, but you can't go inside, and Rockstar says gambling did not fit the story or the economy."
-  },
-  {
-    "title": "Is There a GTA 6 Christmas Update? | Peekhole",
-    "slug": "is-there-a-gta-6-christmas-update-peekhole",
-    "url": "https://blog.peekhole.com/posts/is-there-a-gta-6-christmas-update-peekhole.html",
-    "date": "2026-12-02",
-    "date_display": "December 2, 2026",
-    "description": "Is there a GTA 6 Christmas update? Rockstar hasn't announced one, but a Thanksgiving radio ad appeared after launch, so holiday surprises look possible."
-  },
-  {
-    "title": "Where Is the Mario Easter Egg in GTA 6? | Peekhole",
-    "slug": "where-is-the-mario-easter-egg-in-gta-6-peekhole",
-    "url": "https://blog.peekhole.com/posts/where-is-the-mario-easter-egg-in-gta-6-peekhole.html",
-    "date": "2026-12-02",
-    "date_display": "December 2, 2026",
-    "description": "Where is the Mario Easter egg in GTA 6? At the Lawton Co. Paper Mill ruins in Lummox County, where a floating block drops J and L caps."
   }
 ];
   var STYLE_ID = "peekhole-latest-css";

@@ -3,6 +3,30 @@
   var ROOT = "https://blog.peekhole.com";
   var FALLBACK_POSTS = [
   {
+    "title": "Where Is the Christine Car in GTA 6? | Peekhole",
+    "slug": "where-is-the-christine-car-in-gta-6-peekhole",
+    "url": "https://blog.peekhole.com/posts/where-is-the-christine-car-in-gta-6-peekhole.html",
+    "date": "2026-12-05",
+    "date_display": "December 5, 2026",
+    "description": "Where is the Christine car in GTA 6? Open the small garage across from a farmhouse in North Leonard County to find a red Devanity with plate P05 ESD."
+  },
+  {
+    "title": "How Many Bars Are in GTA 6? | Peekhole",
+    "slug": "how-many-bars-are-in-gta-6-peekhole",
+    "url": "https://blog.peekhole.com/posts/how-many-bars-are-in-gta-6-peekhole.html",
+    "date": "2026-12-05",
+    "date_display": "December 5, 2026",
+    "description": "How many bars are in GTA 6? Rockstar says more than 100 unique bars, plus 1,000+ enterable buildings and 33,000+ unique NPCs across Leonida."
+  },
+  {
+    "title": "When Is the Next GTA 6 Update? | Peekhole",
+    "slug": "when-is-the-next-gta-6-update-peekhole",
+    "url": "https://blog.peekhole.com/posts/when-is-the-next-gta-6-update-peekhole.html",
+    "date": "2026-12-05",
+    "date_display": "December 5, 2026",
+    "description": "When is the next GTA 6 update? Rockstar has not announced one. Fans expect Monday, December 7, since both earlier patches landed on Mondays."
+  },
+  {
     "title": "How Do You Get the GTA 6 Relationship Boost? | Peekhole",
     "slug": "how-do-you-boost-relationship-in-gta-6-peekhole",
     "url": "https://blog.peekhole.com/posts/how-do-you-boost-relationship-in-gta-6-peekhole.html",
@@ -17,30 +41,6 @@
     "date": "2026-12-04",
     "date_display": "December 4, 2026",
     "description": "Did Take-Two confirm GTA 6 on PC? Yes, in DMCA notices it mentions a coming 'commercial release' on PC. No release date has been given yet."
-  },
-  {
-    "title": "Was There a Third Protagonist in GTA 6? | Peekhole",
-    "slug": "was-there-a-third-protagonist-in-gta-6-peekhole",
-    "url": "https://blog.peekhole.com/posts/was-there-a-third-protagonist-in-gta-6-peekhole.html",
-    "date": "2026-12-04",
-    "date_display": "December 4, 2026",
-    "description": "Was there a third protagonist in GTA 6? Rockstar says three leads were considered early on, then cut. A data miner claims to have found 'player_three.'"
-  },
-  {
-    "title": "How Do You Rob a Store in GTA 6? | Peekhole",
-    "slug": "how-do-you-rob-a-store-in-gta-6-peekhole",
-    "url": "https://blog.peekhole.com/posts/how-do-you-rob-a-store-in-gta-6-peekhole.html",
-    "date": "2026-12-03",
-    "date_display": "December 3, 2026",
-    "description": "How do you rob a store in GTA 6? Mask up, aim at the cashier and pick Threaten. Patch 1.003 seems to have quietly cut the Threaten delay."
-  },
-  {
-    "title": "Who Is the Dumpster Lawyer in GTA 6? | Peekhole",
-    "slug": "who-is-the-dumpster-lawyer-in-gta-6-peekhole",
-    "url": "https://blog.peekhole.com/posts/who-is-the-dumpster-lawyer-in-gta-6-peekhole.html",
-    "date": "2026-12-03",
-    "date_display": "December 3, 2026",
-    "description": "Who is the Dumpster Lawyer in GTA 6? A random Vice City character in a suit and bow tie who trades legal advice for pills and can gift a unique pistol."
   }
 ];
   var STYLE_ID = "peekhole-latest-css";

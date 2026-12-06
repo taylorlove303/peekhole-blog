@@ -3,6 +3,30 @@
   var ROOT = "https://blog.peekhole.com";
   var FALLBACK_POSTS = [
   {
+    "title": "Does It Snow in GTA 6? | Peekhole",
+    "slug": "does-it-snow-in-gta-6-peekhole",
+    "url": "https://blog.peekhole.com/posts/does-it-snow-in-gta-6-peekhole.html",
+    "date": "2026-12-06",
+    "date_display": "December 6, 2026",
+    "description": "Does it snow in GTA 6? Not in story mode. A leaked, modded clip shows light snow said to be for a future GTA 6 Online Christmas. Unconfirmed."
+  },
+  {
+    "title": "Did Rockstar Donate GTA 6 to a Library? | Peekhole",
+    "slug": "did-rockstar-donate-gta-6-to-a-library-peekhole",
+    "url": "https://blog.peekhole.com/posts/did-rockstar-donate-gta-6-to-a-library-peekhole.html",
+    "date": "2026-12-06",
+    "date_display": "December 6, 2026",
+    "description": "Did Rockstar donate GTA 6 to a library? Yes. France's national library got the game plus unseen sketches and early builds, with access in early 2027."
+  },
+  {
+    "title": "How Do You Get the GTA 6 Map Poster? | Peekhole",
+    "slug": "how-do-you-get-the-gta-6-map-poster-peekhole",
+    "url": "https://blog.peekhole.com/posts/how-do-you-get-the-gta-6-map-poster-peekhole.html",
+    "date": "2026-12-06",
+    "date_display": "December 6, 2026",
+    "description": "How do you get the GTA 6 map poster? Rockstar Store adds the double-sided map free to physical orders while supplies last. Order by Dec 17 for Christmas."
+  },
+  {
     "title": "Where Is the Christine Car in GTA 6? | Peekhole",
     "slug": "where-is-the-christine-car-in-gta-6-peekhole",
     "url": "https://blog.peekhole.com/posts/where-is-the-christine-car-in-gta-6-peekhole.html",
@@ -17,30 +41,6 @@
     "date": "2026-12-05",
     "date_display": "December 5, 2026",
     "description": "How many bars are in GTA 6? Rockstar says more than 100 unique bars, plus 1,000+ enterable buildings and 33,000+ unique NPCs across Leonida."
-  },
-  {
-    "title": "When Is the Next GTA 6 Update? | Peekhole",
-    "slug": "when-is-the-next-gta-6-update-peekhole",
-    "url": "https://blog.peekhole.com/posts/when-is-the-next-gta-6-update-peekhole.html",
-    "date": "2026-12-05",
-    "date_display": "December 5, 2026",
-    "description": "When is the next GTA 6 update? Rockstar has not announced one. Fans expect Monday, December 7, since both earlier patches landed on Mondays."
-  },
-  {
-    "title": "How Do You Get the GTA 6 Relationship Boost? | Peekhole",
-    "slug": "how-do-you-boost-relationship-in-gta-6-peekhole",
-    "url": "https://blog.peekhole.com/posts/how-do-you-boost-relationship-in-gta-6-peekhole.html",
-    "date": "2026-12-04",
-    "date_display": "December 4, 2026",
-    "description": "How do you get the GTA 6 relationship boost? Take Jason and Lucia to the Old Goliath tree in Ambrosia with a knife and carve J+L into the trunk."
-  },
-  {
-    "title": "Did Take-Two Confirm GTA 6 on PC? | Peekhole",
-    "slug": "did-take-two-confirm-gta-6-on-pc-peekhole",
-    "url": "https://blog.peekhole.com/posts/did-take-two-confirm-gta-6-on-pc-peekhole.html",
-    "date": "2026-12-04",
-    "date_display": "December 4, 2026",
-    "description": "Did Take-Two confirm GTA 6 on PC? Yes, in DMCA notices it mentions a coming 'commercial release' on PC. No release date has been given yet."
   }
 ];
   var STYLE_ID = "peekhole-latest-css";

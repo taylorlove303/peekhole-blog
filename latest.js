@@ -3,6 +3,22 @@
   var ROOT = "https://blog.peekhole.com";
   var FALLBACK_POSTS = [
   {
+    "title": "Does GTA 6 Hint at GTA 7? | Peekhole",
+    "slug": "does-gta-6-hint-at-gta-7-peekhole",
+    "url": "https://blog.peekhole.com/posts/does-gta-6-hint-at-gta-7-peekhole.html",
+    "date": "2026-12-07",
+    "date_display": "December 7, 2026",
+    "description": "Does GTA 6 hint at GTA 7? Fans think a Liberty City postcard in slot 107 of a motel key rack is a clue. Rockstar has said nothing. Here's the theory."
+  },
+  {
+    "title": "What Is the GTA 6 Vice City Dreamin' Album? | Peekhole",
+    "slug": "what-is-gta-6-vice-city-dreamin-album-peekhole",
+    "url": "https://blog.peekhole.com/posts/what-is-gta-6-vice-city-dreamin-album-peekhole.html",
+    "date": "2026-12-07",
+    "date_display": "December 7, 2026",
+    "description": "What is the GTA 6 Vice City Dreamin' album? A March 2027 release of every track on the in-game CircoLoco Records Radio house and techno station."
+  },
+  {
     "title": "Does It Snow in GTA 6? | Peekhole",
     "slug": "does-it-snow-in-gta-6-peekhole",
     "url": "https://blog.peekhole.com/posts/does-it-snow-in-gta-6-peekhole.html",
@@ -25,22 +41,6 @@
     "date": "2026-12-06",
     "date_display": "December 6, 2026",
     "description": "How do you get the GTA 6 map poster? Rockstar Store adds the double-sided map free to physical orders while supplies last. Order by Dec 17 for Christmas."
-  },
-  {
-    "title": "Where Is the Christine Car in GTA 6? | Peekhole",
-    "slug": "where-is-the-christine-car-in-gta-6-peekhole",
-    "url": "https://blog.peekhole.com/posts/where-is-the-christine-car-in-gta-6-peekhole.html",
-    "date": "2026-12-05",
-    "date_display": "December 5, 2026",
-    "description": "Where is the Christine car in GTA 6? Open the small garage across from a farmhouse in North Leonard County to find a red Devanity with plate P05 ESD."
-  },
-  {
-    "title": "How Many Bars Are in GTA 6? | Peekhole",
-    "slug": "how-many-bars-are-in-gta-6-peekhole",
-    "url": "https://blog.peekhole.com/posts/how-many-bars-are-in-gta-6-peekhole.html",
-    "date": "2026-12-05",
-    "date_display": "December 5, 2026",
-    "description": "How many bars are in GTA 6? Rockstar says more than 100 unique bars, plus 1,000+ enterable buildings and 33,000+ unique NPCs across Leonida."
   }
 ];
   var STYLE_ID = "peekhole-latest-css";

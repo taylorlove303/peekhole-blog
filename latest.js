@@ -3,6 +3,30 @@
   var ROOT = "https://blog.peekhole.com";
   var FALLBACK_POSTS = [
   {
+    "title": "What Does the GTA 6 December 8 Update Fix? | Peekhole",
+    "slug": "what-does-the-gta-6-december-8-update-fix-peekhole",
+    "url": "https://blog.peekhole.com/posts/what-does-the-gta-6-december-8-update-fix-peekhole.html",
+    "date": "2026-12-08",
+    "date_display": "December 8, 2026",
+    "description": "What does the GTA 6 December 8 update fix? Patch 1.003.001 fixes three stuck story missions, autosaves, heat haze, invisible players and more."
+  },
+  {
+    "title": "Does the GTA 6 Money Glitch Still Work? | Peekhole",
+    "slug": "does-the-gta-6-money-glitch-still-work-peekhole",
+    "url": "https://blog.peekhole.com/posts/does-the-gta-6-money-glitch-still-work-peekhole.html",
+    "date": "2026-12-08",
+    "date_display": "December 8, 2026",
+    "description": "Does the GTA 6 money glitch still work? The stash bag trick seems patched on Xbox after the Dec 8 update. PS5 is still unclear. Here is what we know."
+  },
+  {
+    "title": "Why Are GTA 6 NPCs So Angry? | Peekhole",
+    "slug": "why-are-gta-6-npcs-so-angry-peekhole",
+    "url": "https://blog.peekhole.com/posts/why-are-gta-6-npcs-so-angry-peekhole.html",
+    "date": "2026-12-08",
+    "date_display": "December 8, 2026",
+    "description": "Why are GTA 6 NPCs so angry? Rockstar's Rob Nelson says it's on purpose: a funny version of today's world where everyone is quick to anger."
+  },
+  {
     "title": "Does GTA 6 Hint at GTA 7? | Peekhole",
     "slug": "does-gta-6-hint-at-gta-7-peekhole",
     "url": "https://blog.peekhole.com/posts/does-gta-6-hint-at-gta-7-peekhole.html",
@@ -17,30 +41,6 @@
     "date": "2026-12-07",
     "date_display": "December 7, 2026",
     "description": "What is the GTA 6 Vice City Dreamin' album? A March 2027 release of every track on the in-game CircoLoco Records Radio house and techno station."
-  },
-  {
-    "title": "Does It Snow in GTA 6? | Peekhole",
-    "slug": "does-it-snow-in-gta-6-peekhole",
-    "url": "https://blog.peekhole.com/posts/does-it-snow-in-gta-6-peekhole.html",
-    "date": "2026-12-06",
-    "date_display": "December 6, 2026",
-    "description": "Does it snow in GTA 6? Not in story mode. A leaked, modded clip shows light snow said to be for a future GTA 6 Online Christmas. Unconfirmed."
-  },
-  {
-    "title": "Did Rockstar Donate GTA 6 to a Library? | Peekhole",
-    "slug": "did-rockstar-donate-gta-6-to-a-library-peekhole",
-    "url": "https://blog.peekhole.com/posts/did-rockstar-donate-gta-6-to-a-library-peekhole.html",
-    "date": "2026-12-06",
-    "date_display": "December 6, 2026",
-    "description": "Did Rockstar donate GTA 6 to a library? Yes. France's national library got the game plus unseen sketches and early builds, with access in early 2027."
-  },
-  {
-    "title": "How Do You Get the GTA 6 Map Poster? | Peekhole",
-    "slug": "how-do-you-get-the-gta-6-map-poster-peekhole",
-    "url": "https://blog.peekhole.com/posts/how-do-you-get-the-gta-6-map-poster-peekhole.html",
-    "date": "2026-12-06",
-    "date_display": "December 6, 2026",
-    "description": "How do you get the GTA 6 map poster? Rockstar Store adds the double-sided map free to physical orders while supplies last. Order by Dec 17 for Christmas."
   }
 ];
   var STYLE_ID = "peekhole-latest-css";

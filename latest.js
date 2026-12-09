@@ -3,6 +3,30 @@
   var ROOT = "https://blog.peekhole.com";
   var FALLBACK_POSTS = [
   {
+    "title": "What Is the GTA 6 Hidden Radio Message? | Peekhole",
+    "slug": "what-is-the-gta-6-hidden-radio-message-peekhole",
+    "url": "https://blog.peekhole.com/posts/what-is-the-gta-6-hidden-radio-message-peekhole.html",
+    "date": "2026-12-09",
+    "date_display": "December 9, 2026",
+    "description": "What is the GTA 6 hidden radio message? A distorted voice in a CircoLoco Records song points to a secret town. Nobody has solved it yet."
+  },
+  {
+    "title": "Can You Play GTA 6 on a Samsung TV? | Peekhole",
+    "slug": "can-you-play-gta-6-on-a-samsung-tv-peekhole",
+    "url": "https://blog.peekhole.com/posts/can-you-play-gta-6-on-a-samsung-tv-peekhole.html",
+    "date": "2026-12-09",
+    "date_display": "December 9, 2026",
+    "description": "Can you play GTA 6 on a Samsung TV? Yes. Since Dec 8 it streams on select 2021+ Samsung Smart TVs via Xbox Cloud Gaming, no console needed."
+  },
+  {
+    "title": "Is GTA 6 Nominated for Game of the Year? | Peekhole",
+    "slug": "is-gta-6-nominated-for-game-of-the-year-peekhole",
+    "url": "https://blog.peekhole.com/posts/is-gta-6-nominated-for-game-of-the-year-peekhole.html",
+    "date": "2026-12-09",
+    "date_display": "December 9, 2026",
+    "description": "Is GTA 6 nominated for Game of the Year? Yes. It leads The Game Awards 2026 with 8 nominations. Winners are revealed Thursday, Dec 10."
+  },
+  {
     "title": "What Does the GTA 6 December 8 Update Fix? | Peekhole",
     "slug": "what-does-the-gta-6-december-8-update-fix-peekhole",
     "url": "https://blog.peekhole.com/posts/what-does-the-gta-6-december-8-update-fix-peekhole.html",
@@ -17,30 +41,6 @@
     "date": "2026-12-08",
     "date_display": "December 8, 2026",
     "description": "Does the GTA 6 money glitch still work? The stash bag trick seems patched on Xbox after the Dec 8 update. PS5 is still unclear. Here is what we know."
-  },
-  {
-    "title": "Why Are GTA 6 NPCs So Angry? | Peekhole",
-    "slug": "why-are-gta-6-npcs-so-angry-peekhole",
-    "url": "https://blog.peekhole.com/posts/why-are-gta-6-npcs-so-angry-peekhole.html",
-    "date": "2026-12-08",
-    "date_display": "December 8, 2026",
-    "description": "Why are GTA 6 NPCs so angry? Rockstar's Rob Nelson says it's on purpose: a funny version of today's world where everyone is quick to anger."
-  },
-  {
-    "title": "Does GTA 6 Hint at GTA 7? | Peekhole",
-    "slug": "does-gta-6-hint-at-gta-7-peekhole",
-    "url": "https://blog.peekhole.com/posts/does-gta-6-hint-at-gta-7-peekhole.html",
-    "date": "2026-12-07",
-    "date_display": "December 7, 2026",
-    "description": "Does GTA 6 hint at GTA 7? Fans think a Liberty City postcard in slot 107 of a motel key rack is a clue. Rockstar has said nothing. Here's the theory."
-  },
-  {
-    "title": "What Is the GTA 6 Vice City Dreamin' Album? | Peekhole",
-    "slug": "what-is-gta-6-vice-city-dreamin-album-peekhole",
-    "url": "https://blog.peekhole.com/posts/what-is-gta-6-vice-city-dreamin-album-peekhole.html",
-    "date": "2026-12-07",
-    "date_display": "December 7, 2026",
-    "description": "What is the GTA 6 Vice City Dreamin' album? A March 2027 release of every track on the in-game CircoLoco Records Radio house and techno station."
   }
 ];
   var STYLE_ID = "peekhole-latest-css";

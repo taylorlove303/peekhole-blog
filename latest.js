@@ -3,6 +3,22 @@
   var ROOT = "https://blog.peekhole.com";
   var FALLBACK_POSTS = [
   {
+    "title": "When Is GTA 6 Online Coming Out? | Peekhole",
+    "slug": "when-is-gta-6-online-coming-out-peekhole",
+    "url": "https://blog.peekhole.com/posts/when-is-gta-6-online-coming-out-peekhole.html",
+    "date": "2026-12-10",
+    "date_display": "December 10, 2026",
+    "description": "When is GTA 6 Online coming out? A new Kotaku report says summer 2027 at the earliest, maybe as a beta. Rockstar has not announced a date."
+  },
+  {
+    "title": "How Do You Dance in GTA 6? | Peekhole",
+    "slug": "how-do-you-dance-in-gta-6-peekhole",
+    "url": "https://blog.peekhole.com/posts/how-do-you-dance-in-gta-6-peekhole.html",
+    "date": "2026-12-10",
+    "date_display": "December 10, 2026",
+    "description": "How do you dance in GTA 6? Hold R2 on PS5 or RT on Xbox where a dance prompt shows up. Where to dance and why it helps Jason and Lucia."
+  },
+  {
     "title": "What Is the GTA 6 Hidden Radio Message? | Peekhole",
     "slug": "what-is-the-gta-6-hidden-radio-message-peekhole",
     "url": "https://blog.peekhole.com/posts/what-is-the-gta-6-hidden-radio-message-peekhole.html",
@@ -25,22 +41,6 @@
     "date": "2026-12-09",
     "date_display": "December 9, 2026",
     "description": "Is GTA 6 nominated for Game of the Year? Yes. It leads The Game Awards 2026 with 8 nominations. Winners are revealed Thursday, Dec 10."
-  },
-  {
-    "title": "What Does the GTA 6 December 8 Update Fix? | Peekhole",
-    "slug": "what-does-the-gta-6-december-8-update-fix-peekhole",
-    "url": "https://blog.peekhole.com/posts/what-does-the-gta-6-december-8-update-fix-peekhole.html",
-    "date": "2026-12-08",
-    "date_display": "December 8, 2026",
-    "description": "What does the GTA 6 December 8 update fix? Patch 1.003.001 fixes three stuck story missions, autosaves, heat haze, invisible players and more."
-  },
-  {
-    "title": "Does the GTA 6 Money Glitch Still Work? | Peekhole",
-    "slug": "does-the-gta-6-money-glitch-still-work-peekhole",
-    "url": "https://blog.peekhole.com/posts/does-the-gta-6-money-glitch-still-work-peekhole.html",
-    "date": "2026-12-08",
-    "date_display": "December 8, 2026",
-    "description": "Does the GTA 6 money glitch still work? The stash bag trick seems patched on Xbox after the Dec 8 update. PS5 is still unclear. Here is what we know."
   }
 ];
   var STYLE_ID = "peekhole-latest-css";

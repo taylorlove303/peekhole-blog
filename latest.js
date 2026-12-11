@@ -3,6 +3,30 @@
   var ROOT = "https://blog.peekhole.com";
   var FALLBACK_POSTS = [
   {
+    "title": "Did GTA 6 Win Game of the Year? | Peekhole",
+    "slug": "did-gta-6-win-game-of-the-year-peekhole",
+    "url": "https://blog.peekhole.com/posts/did-gta-6-win-game-of-the-year-peekhole.html",
+    "date": "2026-12-11",
+    "date_display": "December 11, 2026",
+    "description": "Did GTA 6 win Game of the Year? Yes. At The Game Awards 2026 it won 8 of its 9 nominations, including GOTY. See every award it took home."
+  },
+  {
+    "title": "Is Peekhole in the GTA 6 News Feed? | Peekhole",
+    "slug": "is-peekhole-in-the-gta-6-news-feed-peekhole",
+    "url": "https://blog.peekhole.com/posts/is-peekhole-in-the-gta-6-news-feed-peekhole.html",
+    "date": "2026-12-11",
+    "date_display": "December 11, 2026",
+    "description": "Is Peekhole in the GTA 6 news feed? Yes. A Daily Globe story on the in-game phone credits Peekhole with a drop in street sex work in the capital."
+  },
+  {
+    "title": "Is the GTA 6 Original Score Out? | Peekhole",
+    "slug": "is-the-gta-6-original-score-out-peekhole",
+    "url": "https://blog.peekhole.com/posts/is-the-gta-6-original-score-out-peekhole.html",
+    "date": "2026-12-11",
+    "date_display": "December 11, 2026",
+    "description": "Is the GTA 6 Original Score out? Yes. Justice released the 51-track score album on December 11, 2026, with The Weeknd, Djo and Boys Noize."
+  },
+  {
     "title": "When Is GTA 6 Online Coming Out? | Peekhole",
     "slug": "when-is-gta-6-online-coming-out-peekhole",
     "url": "https://blog.peekhole.com/posts/when-is-gta-6-online-coming-out-peekhole.html",
@@ -17,30 +41,6 @@
     "date": "2026-12-10",
     "date_display": "December 10, 2026",
     "description": "How do you dance in GTA 6? Hold R2 on PS5 or RT on Xbox where a dance prompt shows up. Where to dance and why it helps Jason and Lucia."
-  },
-  {
-    "title": "What Is the GTA 6 Hidden Radio Message? | Peekhole",
-    "slug": "what-is-the-gta-6-hidden-radio-message-peekhole",
-    "url": "https://blog.peekhole.com/posts/what-is-the-gta-6-hidden-radio-message-peekhole.html",
-    "date": "2026-12-09",
-    "date_display": "December 9, 2026",
-    "description": "What is the GTA 6 hidden radio message? A distorted voice in a CircoLoco Records song points to a secret town. Nobody has solved it yet."
-  },
-  {
-    "title": "Can You Play GTA 6 on a Samsung TV? | Peekhole",
-    "slug": "can-you-play-gta-6-on-a-samsung-tv-peekhole",
-    "url": "https://blog.peekhole.com/posts/can-you-play-gta-6-on-a-samsung-tv-peekhole.html",
-    "date": "2026-12-09",
-    "date_display": "December 9, 2026",
-    "description": "Can you play GTA 6 on a Samsung TV? Yes. Since Dec 8 it streams on select 2021+ Samsung Smart TVs via Xbox Cloud Gaming, no console needed."
-  },
-  {
-    "title": "Is GTA 6 Nominated for Game of the Year? | Peekhole",
-    "slug": "is-gta-6-nominated-for-game-of-the-year-peekhole",
-    "url": "https://blog.peekhole.com/posts/is-gta-6-nominated-for-game-of-the-year-peekhole.html",
-    "date": "2026-12-09",
-    "date_display": "December 9, 2026",
-    "description": "Is GTA 6 nominated for Game of the Year? Yes. It leads The Game Awards 2026 with 8 nominations. Winners are revealed Thursday, Dec 10."
   }
 ];
   var STYLE_ID = "peekhole-latest-css";

@@ -3,6 +3,30 @@
   var ROOT = "https://blog.peekhole.com";
   var FALLBACK_POSTS = [
   {
+    "title": "Is GTA 6 Banned Anywhere? | Peekhole",
+    "slug": "is-gta-6-banned-anywhere-peekhole",
+    "url": "https://blog.peekhole.com/posts/is-gta-6-banned-anywhere-peekhole.html",
+    "date": "2026-12-12",
+    "date_display": "December 12, 2026",
+    "description": "Is GTA 6 banned anywhere? Yes, in Iraq. Its media regulator banned the game on December 9, 2026, with fines of about $20,000 per violation."
+  },
+  {
+    "title": "Who Is Vanessa ViceCakes in GTA 6? | Peekhole",
+    "slug": "who-is-vanessa-vicecakes-in-gta-6-peekhole",
+    "url": "https://blog.peekhole.com/posts/who-is-vanessa-vicecakes-in-gta-6-peekhole.html",
+    "date": "2026-12-12",
+    "date_display": "December 12, 2026",
+    "description": "Who is Vanessa ViceCakes in GTA 6? She is the Peekhole creator whose Chapter 3 laptop hides her fan DMs, an AI slip-up and a free pink car."
+  },
+  {
+    "title": "What Happens If You Steal a Coil in GTA 6? | Peekhole",
+    "slug": "what-happens-if-you-steal-a-coil-in-gta-6-peekhole",
+    "url": "https://blog.peekhole.com/posts/what-happens-if-you-steal-a-coil-in-gta-6-peekhole.html",
+    "date": "2026-12-12",
+    "date_display": "December 12, 2026",
+    "description": "What happens if you steal a Coil in GTA 6? The car locks you inside, then drives you to the police or holds you until they arrive. How to escape."
+  },
+  {
     "title": "Did GTA 6 Win Game of the Year? | Peekhole",
     "slug": "did-gta-6-win-game-of-the-year-peekhole",
     "url": "https://blog.peekhole.com/posts/did-gta-6-win-game-of-the-year-peekhole.html",
@@ -17,30 +41,6 @@
     "date": "2026-12-11",
     "date_display": "December 11, 2026",
     "description": "Is Peekhole in the GTA 6 news feed? Yes. A Daily Globe story on the in-game phone credits Peekhole with a drop in street sex work in the capital."
-  },
-  {
-    "title": "Is the GTA 6 Original Score Out? | Peekhole",
-    "slug": "is-the-gta-6-original-score-out-peekhole",
-    "url": "https://blog.peekhole.com/posts/is-the-gta-6-original-score-out-peekhole.html",
-    "date": "2026-12-11",
-    "date_display": "December 11, 2026",
-    "description": "Is the GTA 6 Original Score out? Yes. Justice released the 51-track score album on December 11, 2026, with The Weeknd, Djo and Boys Noize."
-  },
-  {
-    "title": "When Is GTA 6 Online Coming Out? | Peekhole",
-    "slug": "when-is-gta-6-online-coming-out-peekhole",
-    "url": "https://blog.peekhole.com/posts/when-is-gta-6-online-coming-out-peekhole.html",
-    "date": "2026-12-10",
-    "date_display": "December 10, 2026",
-    "description": "When is GTA 6 Online coming out? A new Kotaku report says summer 2027 at the earliest, maybe as a beta. Rockstar has not announced a date."
-  },
-  {
-    "title": "How Do You Dance in GTA 6? | Peekhole",
-    "slug": "how-do-you-dance-in-gta-6-peekhole",
-    "url": "https://blog.peekhole.com/posts/how-do-you-dance-in-gta-6-peekhole.html",
-    "date": "2026-12-10",
-    "date_display": "December 10, 2026",
-    "description": "How do you dance in GTA 6? Hold R2 on PS5 or RT on Xbox where a dance prompt shows up. Where to dance and why it helps Jason and Lucia."
   }
 ];
   var STYLE_ID = "peekhole-latest-css";
